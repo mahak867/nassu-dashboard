@@ -9,6 +9,8 @@ An end-to-end analysis plus a Streamlit dashboard. It turns 10,194 order lines i
 ![Plotly](https://img.shields.io/badge/Plotly-interactive-1baf7a)
 ![Tests](https://img.shields.io/badge/tests-13%20passing-008300)
 
+### 🚀 [Live dashboard → mahak-candy-route-efficiency.streamlit.app](https://mahak-candy-route-efficiency.streamlit.app)
+
 **📄 [Research paper (PDF)](reports/Nassau_Candy_Route_Efficiency_Research_Paper.pdf) · 📋 [Executive summary (PDF)](reports/Nassau_Candy_Executive_Summary.pdf) · 📊 [Dashboard tour](#dashboard-tour) · 🧪 [Scenario results](#scenario-analysis)**
 
 ![Executive Insights](docs/screenshots/00_executive_insights.png)
@@ -192,7 +194,7 @@ The 13 tests cover the cleaning rules, the lead-time correction, KPI definitions
 |---|---|
 | Research paper (EDA, insights, recommendations) | [PDF](reports/Nassau_Candy_Route_Efficiency_Research_Paper.pdf) · [DOCX](reports/Nassau_Candy_Route_Efficiency_Research_Paper.docx) |
 | Executive summary for government stakeholders | [PDF](reports/Nassau_Candy_Executive_Summary.pdf) · [DOCX](reports/Nassau_Candy_Executive_Summary.docx) |
-| Streamlit dashboard (live analytics) | [`app.py`](app.py) |
+| Streamlit dashboard (live analytics) | **[Live app](https://mahak-candy-route-efficiency.streamlit.app)** · source [`app.py`](app.py) |
 | Scenario analysis | [`reports/tables/scenario_analysis.csv`](reports/tables/scenario_analysis.csv) |
 | KPI tables (CSV) | [`reports/tables/`](reports/tables) |
 
