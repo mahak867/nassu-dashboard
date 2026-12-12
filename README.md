@@ -11,6 +11,8 @@ An end-to-end analysis plus a Streamlit dashboard. It turns 10,194 order lines i
 
 ### 🚀 [Live dashboard → mahak-candy-route-efficiency.streamlit.app](https://mahak-candy-route-efficiency.streamlit.app)
 
+The app is on Streamlit Community Cloud, which puts apps to sleep after a stretch without visitors. If you see "This app has gone to sleep", press the button to wake it and give it about a minute. The [dashboard tour](#dashboard-tour) below shows every page if you would rather not wait.
+
 **📄 [Research paper (PDF)](reports/Nassau_Candy_Route_Efficiency_Research_Paper.pdf) · 📋 [Executive summary (PDF)](reports/Nassau_Candy_Executive_Summary.pdf) · 📊 [Dashboard tour](#dashboard-tour) · 🧪 [Scenario results](#scenario-analysis)**
 
 ![Executive Insights](docs/screenshots/00_executive_insights.png)
